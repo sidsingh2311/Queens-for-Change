@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Queens Of Change Foundation | Empowering Women</title>
+  <meta name="description" content="Empowering Women. Transforming Communities. Rewriting Futures.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=DM+Mono:wght@500&family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var t = localStorage.getItem("qoc-theme");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-outline" aria-hidden="true"></div>
+
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader-text"><span class="preloader-inner">QoC</span></div>
+    <div class="preloader-progress"><div class="preloader-bar"></div></div>
+  </div>
+
+  <nav id="navbar">
+    <a href="#home" class="logo hover-target">QoC</a>
+    <div class="nav-links">
+      <a href="#about" class="hover-target">About</a>
+      <a href="#programs" class="hover-target">Programs</a>
+      <a href="#featured" class="hover-target">Story</a>
+      <a href="#cta" class="hover-target">Volunteer</a>
+    </div>
+    <button class="theme-toggle hover-target" id="themeToggle" type="button" aria-label="Toggle light and dark theme">
+      <svg class="theme-icon icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+        <circle cx="12" cy="12" r="4" fill="currentColor"/>
+        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
+      </svg>
+      <svg class="theme-icon icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" hidden>
+        <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z" fill="currentColor"/>
+      </svg>
+    </button>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="hero-bg" id="heroBg" aria-hidden="true"></div>
+    <div class="hero-content">
+      <div class="hero-title-wrapper">
+        <h1 class="display-title">Queens Of Change</h1>
+      </div>
+      <h2 class="sub-heading">Empowering Women. Transforming Communities.</h2>
+      <p class="sub-copy">We believe every woman carries within her the power to reshape the world — she just needs the stage.</p>
+      <a href="#cta" class="btn btn-primary hover-target">Join The Movement</a>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="about-grid">
+      <div class="about-text reveal-up">
+        <h2>We Are Queens Of Change</h2>
+        <p>The Queens Of Change Foundation was born from a simple, radical belief: that when women rise, entire communities rise with them.</p>
+        <p>Founded in 2018, we work at the intersection of education, leadership, and economic empowerment — running programs that equip women and girls with the skills, networks, and confidence to lead.</p>
+        <p>From rural community workshops to urban boardroom mentorships, our reach is wide — and our impact is real.</p>
+      </div>
+      <figure class="img-wrapper reveal-scale delay-1">
+        <img
+          class="about-image"
+          id="parallaxImg"
+          src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1000&auto=format&fit=crop"
+          alt="Women collaborating during a leadership workshop"
+          loading="lazy"
+        >
+        <figcaption>Leadership workshop · Nairobi, 2025</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="impact" id="impact">
+    <div class="stats-grid">
+      <div class="stat-item reveal-up">
+        <h3 class="stat-number" data-target="12000">0</h3>
+        <p>Lives Transformed</p>
+      </div>
+      <div class="stat-item reveal-up delay-1">
+        <h3 class="stat-number" data-target="850">0</h3>
+        <p>Active Changemakers</p>
+      </div>
+      <div class="stat-item reveal-up delay-2">
+        <h3 class="stat-number" data-target="40">0</h3>
+        <p>Ongoing Initiatives</p>
+      </div>
+      <div class="stat-item reveal-up delay-3">
+        <h3 class="stat-number" data-target="14">0</h3>
+        <p>Global Reach</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="programs">
+    <div class="programs-intro reveal-up">
+      <h2 class="sub-heading">Our Focus Areas</h2>
+    </div>
+    <div class="programs-grid">
+      <article class="card reveal-up hover-target">
+        <img class="card-img" src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=600&auto=format&fit=crop" alt="Girl studying with books" loading="lazy">
+        <i data-lucide="book-open" width="40" height="40"></i>
+        <h3>Education &amp; Scholarships</h3>
+        <p>Breaking barriers to learning for girls in underserved regions, ensuring access to quality education.</p>
+      </article>
+      <article class="card reveal-up delay-1 hover-target">
+        <img class="card-img" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=600&auto=format&fit=crop" alt="Woman speaking at a leadership event" loading="lazy">
+        <i data-lucide="trending-up" width="40" height="40"></i>
+        <h3>Leadership Training</h3>
+        <p>Building the next generation of women leaders through intensive mentorship and public speaking workshops.</p>
+      </article>
+      <article class="card reveal-up delay-2 hover-target">
+        <img class="card-img" src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=600&auto=format&fit=crop" alt="Women in a business meeting" loading="lazy">
+        <i data-lucide="briefcase" width="40" height="40"></i>
+        <h3>Economic Upliftment</h3>
+        <p>Microfinance, skill-building, and robust entrepreneurship support to foster financial independence.</p>
+      </article>
+      <article class="card reveal-up delay-3 hover-target">
+        <img class="card-img" src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?q=80&w=600&auto=format&fit=crop" alt="Women supporting each other in a calm space" loading="lazy">
+        <i data-lucide="heart" width="40" height="40"></i>
+        <h3>Mental Health &amp; Wellness</h3>
+        <p>Because healing is also revolution — programs that nurture wellbeing alongside ambition.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="featured" id="featured">
+    <div class="featured-bg" id="featuredBg" aria-hidden="true"></div>
+    <div class="featured-content reveal-up">
+      <p class="section-label">The Story</p>
+      <h2>We build stages where women become the headline.</h2>
+      <p>Our work is equal parts strategy and soul. We partner with local leaders, invest in long-term ecosystems, and deliver programs that scale impact without losing intimacy.</p>
+    </div>
+  </section>
+
+  <section class="testimonials" id="testimonials">
+    <div class="testimonials-intro reveal-up">
+      <h2 class="sub-heading">Voices From Our Community</h2>
+    </div>
+    <div class="testimonials-grid">
+      <blockquote class="testimonial reveal-up hover-target">
+        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=200&auto=format&fit=crop" alt="" class="testimonial-avatar" loading="lazy">
+        <p>&ldquo;I walked in searching for support and left with a sisterhood that changed my career.&rdquo;</p>
+        <cite>Samira N. — Program Alumna</cite>
+      </blockquote>
+      <blockquote class="testimonial reveal-up delay-1 hover-target">
+        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop" alt="" class="testimonial-avatar" loading="lazy">
+        <p>&ldquo;Queens Of Change doesn&rsquo;t just fund programs, they build ecosystems.&rdquo;</p>
+        <cite>Leila O. — Community Partner</cite>
+      </blockquote>
+      <blockquote class="testimonial reveal-up delay-2 hover-target">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop" alt="" class="testimonial-avatar" loading="lazy">
+        <p>&ldquo;Volunteering here reminded me that impact is a daily decision.&rdquo;</p>
+        <cite>Priya K. — Volunteer Lead</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="cta" class="cta-section">
+    <h2 class="reveal-up">Be Part of the Change</h2>
+    <p class="reveal-up delay-1">&ldquo;Whether you give your time, your skills, or your support — every act of solidarity moves us forward.&rdquo;</p>
+    <div class="cta-buttons reveal-up delay-2">
+      <button class="btn btn-outline hover-target" type="button" data-open-modal>Volunteer With Us</button>
+      <a class="btn btn-primary hover-target" href="https://example.org/donate" target="_blank" rel="noopener noreferrer">Donate Now</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand reveal-up">
+        <div class="logo">QoC</div>
+        <p>Empowering Women. Rewriting Futures.</p>
+      </div>
+      <nav class="footer-nav reveal-up delay-1" aria-label="Footer">
+        <a href="#home" class="hover-target">Home</a>
+        <a href="#about" class="hover-target">About</a>
+        <a href="#programs" class="hover-target">Programs</a>
+        <a href="#cta" class="hover-target">Donate</a>
+      </nav>
+      <div class="footer-social reveal-up delay-2">
+        <a href="https://instagram.com" class="hover-target" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i data-lucide="instagram"></i></a>
+        <a href="https://x.com" class="hover-target" aria-label="X" target="_blank" rel="noopener noreferrer"><i data-lucide="twitter"></i></a>
+        <a href="https://linkedin.com" class="hover-target" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i data-lucide="linkedin"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Queens Of Change Foundation. &ldquo;Because change has always had a queen.&rdquo;</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="volunteer-modal" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <button class="modal-close hover-target" type="button" data-close-modal aria-label="Close">&times;</button>
+      <h3>Volunteer With Us</h3>
+      <p>Share a few details and our team will reach out within 48 hours.</p>
+      <form class="volunteer-form">
+        <label>Full Name <input type="text" name="name" required autocomplete="name"></label>
+        <label>Email <input type="email" name="email" required autocomplete="email"></label>
+        <label>
+          How would you like to help?
+          <select name="interest" required>
+            <option value="">Select an option</option>
+            <option value="mentorship">Mentorship &amp; Coaching</option>
+            <option value="facilitation">Program Facilitation</option>
+            <option value="fundraising">Fundraising</option>
+            <option value="outreach">Community Outreach</option>
+          </select>
+        </label>
+        <button class="btn btn-primary hover-target" type="submit">Submit Application</button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
